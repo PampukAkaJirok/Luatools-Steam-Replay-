@@ -1,0 +1,28 @@
+{
+  "name": "luatools-replay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Games added via LuaTools, with their real playtime, shown on the Steam Replay page",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "gui": "node src/cli.js --gui",
+    "setup": "node src/cli.js --install",
+    "status": "node src/cli.js --status",
+    "report": "node src/cli.js --report",
+    "once": "node src/cli.js --once",
+    "uninstall": "node src/cli.js --uninstall",
+    "build": "node build.js",
+    "uitest": "node bin/uitest.js",
+    "uishot": "node bin/uishot.js",
+    "probe": "node bin/probe.js",
+    "shot": "node bin/status.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "postject": "^1.0.0-alpha.6"
+  }
+}
